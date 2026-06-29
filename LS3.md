@@ -1,0 +1,13 @@
+## Báo cáo phân tích
+
+**Input**: danh sách các sinh viên
+
+**Output**: danh sách sinh viên đang học
+
+**Điều kiện**: status == "active"
+
+**Các bước xử lí API**:
+- Client gửi yêu cầu
+- FastAPI Nhận yêu cầu và tìm API có đúng đường dẫn
+- Thực thi hàm xử lí
+- Trả về kết quả
